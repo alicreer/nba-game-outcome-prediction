@@ -7,6 +7,8 @@ I built this project to explore how well NBA game outcomes can be predicted usin
 
 The project combines Python, SQL, statistical modelling and machine learning, before using the fitted probabilities in a Monte Carlo simulation of the remaining 2026–27 regular-season games.
 
+There is also an accompanying report: [TO BE UPLOADED]
+
 ## What I did
 
 I collected team-level game results across the 2022–23 to 2026–27 seasons, cleaned and reshaped them into a game-level dataset, and developed pre-game features covering team form and underlying performance. These include rolling points differentials, offensive and defensive ratings, Elo rating differences, season-to-date performance and back-to-back scheduling.
