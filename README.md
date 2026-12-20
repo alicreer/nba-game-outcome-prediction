@@ -119,6 +119,12 @@ Although the evaluation uses chronological splits, some feature development and 
 
 Future improvements could include player-level availability, more detailed rest and travel measures, and a fully reproducible data-ingestion pipeline. I would also like to track predictions made before tip-off through the rest of the 2026–27 season to see how the models perform on genuinely new games.
 
+The following plots provide further insight into the GLM's predicted probabilities and calibration.
+
+![GLM predicted probability distribution](figures/NBA_probability_distribution.png)
+
+![GLM calibration curve](figures/NBA_calibration_curve.png)
+
 ---
 
 **Author:** Alistair Creer  
