@@ -1,0 +1,36 @@
+Model,Covariate,Importance
+GLM,X1_season_points_diff,0.0002869480842367933
+GLM,X3_point_diff16,0.012804229959487134
+GLM,X4_off_rating_diff,0.03501815466186793
+GLM,X5_def_rating_advantage,0.04832429274745196
+GLM,X9_elo_diff,0.08536700196813099
+GLM,X11_home_b2b,0.004196787904152099
+GLM,X12_away_b2b,0.00024607362497526265
+Decision Tree,X1_season_points_diff,0.0
+Decision Tree,X3_point_diff16,0.004123139731246739
+Decision Tree,X4_off_rating_diff,0.0
+Decision Tree,X5_def_rating_advantage,0.0
+Decision Tree,X9_elo_diff,0.14229695705697137
+Decision Tree,X11_home_b2b,0.0
+Decision Tree,X12_away_b2b,0.0
+Random Forest,X1_season_points_diff,0.0002121493063567792
+Random Forest,X3_point_diff16,0.02188299740407327
+Random Forest,X4_off_rating_diff,0.004931731634356962
+Random Forest,X5_def_rating_advantage,0.0066545163018621786
+Random Forest,X9_elo_diff,0.04022224573447728
+Random Forest,X11_home_b2b,0.000639391208551543
+Random Forest,X12_away_b2b,-0.00038926267125949376
+Gradient Boosting,X1_season_points_diff,0.00034681089721317894
+Gradient Boosting,X3_point_diff16,0.0157248878319441
+Gradient Boosting,X4_off_rating_diff,0.0018348227334476607
+Gradient Boosting,X5_def_rating_advantage,0.00240254451265971
+Gradient Boosting,X9_elo_diff,0.06644142314172394
+Gradient Boosting,X11_home_b2b,0.002878116906992645
+Gradient Boosting,X12_away_b2b,-0.0012035779143538816
+XGBoost,X1_season_points_diff,5.841255187988281e-05
+XGBoost,X3_point_diff16,0.018875718116760254
+XGBoost,X4_off_rating_diff,0.0018380165100097656
+XGBoost,X5_def_rating_advantage,0.0017503261566162109
+XGBoost,X9_elo_diff,0.06981887817382812
+XGBoost,X11_home_b2b,0.0019552230834960936
+XGBoost,X12_away_b2b,6.971359252929687e-05

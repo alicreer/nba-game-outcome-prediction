@@ -1,0 +1,6 @@
+Covariate 1,Covariate 2,Correlation
+X3_point_diff16,X10_opponent_adjusted_diff16,0.9855715370368252
+X4_off_rating_diff,X7_effective_fg_diff,0.8665786220508019
+X9_elo_diff,X10_opponent_adjusted_diff16,0.8465544735417203
+X3_point_diff16,X9_elo_diff,0.8417946836833848
+X3_point_diff16,X4_off_rating_diff,0.8019277245148437

@@ -1,0 +1,31 @@
+team,team_name,conference,model_prediction,over_under,difference,pick
+ATL,Atlanta Hawks,East,49.2,43.5,5.700000000000003,Over
+BKN,Brooklyn Nets,East,29.5,24.5,5.0,Over
+MIL,Milwaukee Bucks,East,28.6,25.5,3.1000000000000014,Over
+MIA,Miami Heat,East,49.2,46.5,2.700000000000003,Over
+CHI,Chicago Bulls,East,31.8,29.5,2.3000000000000007,Over
+DET,Detroit Pistons,East,50.7,48.5,2.200000000000003,Over
+PHI,Philadelphia 76ers,East,51.9,50.5,1.3999999999999986,Over
+ORL,Orlando Magic,East,43.8,43.5,0.29999999999999716,Over
+BOS,Boston Celtics,East,51.7,51.5,0.20000000000000284,Over
+WAS,Washington Wizards,East,28.9,34.5,-5.600000000000001,Under
+TOR,Toronto Raptors,East,37.8,46.5,-8.700000000000003,Under
+CHA,Charlotte Hornets,East,29.3,38.5,-9.2,Under
+NYK,New York Knicks,East,43.1,52.5,-9.399999999999999,Under
+CLE,Cleveland Cavaliers,East,39.1,48.5,-9.399999999999999,Under
+IND,Indiana Pacers,East,34.6,44.5,-9.899999999999999,Under
+MEM,Memphis Grizzlies,West,43.7,29.5,14.200000000000003,Over
+LAL,Los Angeles Lakers,West,55.5,45.5,10.0,Over
+HOU,Houston Rockets,West,56.5,48.5,8.0,Over
+POR,Portland Trail Blazers,West,49.2,41.5,7.700000000000003,Over
+MIN,Minnesota Timberwolves,West,53.0,47.5,5.5,Over
+DAL,Dallas Mavericks,West,38.9,33.5,5.399999999999999,Over
+GSW,Golden State Warriors,West,40.0,37.5,2.5,Over
+LAC,LA Clippers,West,30.7,28.5,2.1999999999999993,Over
+SAC,Sacramento Kings,West,20.8,20.5,0.3000000000000007,Over
+NOP,New Orleans Pelicans,West,28.4,28.5,-0.10000000000000142,Under
+PHX,Phoenix Suns,West,39.2,39.5,-0.29999999999999716,Under
+DEN,Denver Nuggets,West,46.1,48.5,-2.3999999999999986,Under
+SAS,San Antonio Spurs,West,57.9,60.5,-2.6000000000000014,Under
+UTA,Utah Jazz,West,26.9,37.5,-10.600000000000001,Under
+OKC,Oklahoma City Thunder,West,43.9,61.5,-17.6,Under
