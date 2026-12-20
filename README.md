@@ -68,6 +68,12 @@ I also compared the simulated mean win totals with published preseason over/unde
 
 ![GLM projected wins compared with preseason over/under lines](results/figures/day6/NBA_over_under_comparison.png)
 
+The following plots provide further insight into the GLM's predicted probabilities and calibration.
+
+![GLM predicted probability distribution](figures/NBA_probability_distribution.png)
+
+![GLM calibration curve](figures/NBA_calibration_curve.png)
+
 ## Project structure
 
 ```text
@@ -118,12 +124,6 @@ There are several important limitations. NBA outcomes depend on factors such as 
 Although the evaluation uses chronological splits, some feature development and analysis involved looking at the 2025–26 results, so those results should not be described as an entirely untouched, independent test. A stronger follow-up would freeze the modelling pipeline and evaluate it prospectively on games that occur after the model has been finalised.
 
 Future improvements could include player-level availability, more detailed rest and travel measures, and a fully reproducible data-ingestion pipeline. I would also like to track predictions made before tip-off through the rest of the 2026–27 season to see how the models perform on genuinely new games.
-
-The following plots provide further insight into the GLM's predicted probabilities and calibration.
-
-![GLM predicted probability distribution](figures/NBA_probability_distribution.png)
-
-![GLM calibration curve](figures/NBA_calibration_curve.png)
 
 ---
 
